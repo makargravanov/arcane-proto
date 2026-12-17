@@ -1,0 +1,8 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Мастер печатей</title><link rel="stylesheet" href="style.css">
+<body><header><div class="brand"><i id="logo"></i>Мастер печатей</div><nav><button id="play" class="on">Игра</button><button id="guide">Гайд</button></nav><div class="tools"><button id="hotseat" title="Хотсит · два игрока" aria-label="Хотсит" onclick="settings();document.getElementById('m').value='manual'"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="10" r="5"/><path d="M2 27V24Q2 18 11 18T20 24V27M20 5A5 5 0 0 1 20 15M22 18Q30 18 30 25V27"/></svg><span>Хотсит</span></button><button id="history" title="Журнал партии"></button><button id="view" title="Вид сверху"></button><button id="menu" title="Настройки и новая игра"></button></div></header>
+<main id="arena"><div id="round"></div><section id="stage"><div id="orbit"></div><aside id="left"></aside><div id="scene"><div id="slab"><div id="board"></div></div></div><aside id="right"></aside></section>
+<div id="bar"></div><section id="rack"></section><div id="bottom"></div></main>
+<article id="book" hidden></article>
+<dialog id="modal"><div id="popup"></div></dialog>
+<select hidden id="mode"><option value="bot">Дуэль с ботом</option><option value="manual">Хотсит · два игрока</option><option value="sandbox">Песочница</option></select><select hidden id="supply"><option value="bag">Выбор из трёх</option><option value="all">Все элементы</option></select>
+<dialog id="curtain"></dialog><script src="engine.js"></script><script src="duel.js"></script><script src="game.js"></script></body></html>
